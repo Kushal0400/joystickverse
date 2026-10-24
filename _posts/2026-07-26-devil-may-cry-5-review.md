@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Devil May Cry 5 — The Stylish Action Game That Redefined the Genre"
+title: "Devil May Cry 5 (DMC5) Review: Nero, Dante & V"
 date: 2026-07-26
-description: "Devil May Cry 5 review — three playable characters, Devil Breaker system, V's familiar combat, and why Capcom's 2019 comeback is still the best character action game ever made."
-keywords: "Devil May Cry 5 review, DMC5 Nero Dante V, Devil Breaker, SSS rank, Capcom character action game"
+description: "Devil May Cry 5 (DMC5) review: how Nero, V and Dante play, the Devil Breaker system, SSS ranking, boss fights, and what the Vergil DLC adds."
+keywords: "Devil May Cry 5 review, DMC5 review, dmc 5, DMC5 Nero Dante V, Devil May Cry 5 genre, Devil Breaker, SSS rank, Capcom character action game"
 category: Action
 type: Review
 label: "⭐ Review"
@@ -13,8 +13,9 @@ score_label: "Masterpiece"
 score_summary: "After DMC4's unfinished back half and the controversial DmC reboot, Capcom came back with DMC5 and silenced every critic. This is character action at its absolute peak."
 read_time: "9 min"
 excerpt: "Nero, Dante, V — three completely different playstyles, one unforgettable game. DMC5 is still the best character action game ever made."
-author_bio: "Gaming writer at JoystickVerse. Has spent an embarrassing number of hours chasing SSS rank. No regrets."
+author_bio: "Gaming writer at JoystickVerse. Covers action games, reviews and guides."
 schema_type: Review
+game_name: "Devil May Cry 5"
 
 specs:
   Developer: "Capcom"
@@ -39,6 +40,8 @@ cons:
 verdict: "Devil May Cry 5 is the best the genre has ever been. Three characters with completely distinct combat philosophies, a banging soundtrack, boss fights that demand everything you've learned, and a style system that makes you feel like the coolest person alive when it finally clicks. Capcom didn't just make a great action game — they made the definitive one. If you call yourself a fan of action games and you haven't played DMC5, fix that today."
 
 toc:
+  - id: "what"
+    label: "What Is Devil May Cry 5?"
   - id: "comeback"
     label: "The Comeback Story"
   - id: "nero"
@@ -53,15 +56,21 @@ toc:
     label: "Boss Fights: A Masterclass"
   - id: "vergil"
     label: "Vergil DLC — Special Edition"
+  - id: "more"
+    label: "More Action Games to Try"
   - id: "verdict"
     label: "JoystickVerse Verdict"
 ---
 
-In 2013, Capcom handed the Devil May Cry franchise to Ninja Theory for a full reboot called DmC: Devil May Cry. It was a divisive game — some liked it, the hardcore fanbase did not. Then came Devil May Cry 5 in 2019, a direct continuation of the original series, and every debate about the franchise's direction ended immediately.
+In 2013, Capcom handed the Devil May Cry franchise to Ninja Theory for a full reboot called DmC: Devil May Cry. It was a divisive game — some liked it, the hardcore fanbase did not. Then came Devil May Cry 5 (DMC5) in 2019, a direct continuation of the original series, and every debate about the franchise's direction ended immediately.
 
 DMC5 is not just the best game in the series. It is the best character action game ever made.
 
 {% include specs.html %}
+
+## What Is Devil May Cry 5? {#what}
+
+Devil May Cry 5 (DMC5) is a character action, or hack-and-slash, game from Capcom, released on March 8, 2019 for PS4, Xbox One and PC, and later on PS5 and Xbox Series X/S. You play three characters, Nero, V and Dante, and the game grades your combat with a style rank that runs all the way up to SSS. The Special Edition adds Vergil as a fourth playable character.
 
 ## The Comeback Story {#comeback}
 
@@ -124,6 +133,14 @@ The final sequence of boss fights, in particular, is a sustained high that the g
 The **Special Edition**, released November 2020 for PS5 and Xbox Series X/S (and as a paid update on PC), adds **Vergil** as a fully playable fourth character with his own campaign replacing V's missions. Vergil uses the Yamato, Mirage Swords, and Beowulf in a high-precision, extremely high-skill playstyle that's more demanding than any other character in the game.
 
 If you're on PS5 or PC, get the Special Edition. Vergil alone is worth the upgrade, and the next-gen version also runs at 4K/120fps, which makes the already-spectacular combat feel even better.
+
+## More Action Games to Try {#more}
+
+If DMC5 is your kind of game, these are worth a look next:
+
+- **Tighter, more punishing combat:** our [Sekiro beginner's guide](/sekiro-beginners-guide/) covers the posture system and how to survive the early hours.
+- **Heavier, story-driven action:** our [God of War Ragnarök review](/god-of-war-ragnarok-review/).
+- **Fast, acrobatic combat:** our [Marvel's Spider-Man 2 review](/spiderman-2-review/).
 
 ## JoystickVerse Verdict {#verdict}
 

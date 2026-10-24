@@ -26,12 +26,14 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "{{ page.schema_type | default: 'Article' }}",
-    "headline": "{{ page.title }}",
-    "author": { "@type": "Person", "name": "{{ page.author | default: site.author }}" },
+    "@type": {{ page.schema_type | default: 'Article' | jsonify }},
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page.description | default: page.excerpt | jsonify }},
+    "author": { "@type": "Person", "name": {{ page.author | default: site.author | jsonify }} },
     "publisher": { "@type": "Organization", "name": "JoystickVerse" },
     "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
-    "image": "{{ site.url }}{{ site.baseurl }}/images/{{ page.hero_image }}"
+    "image": {{ site.url | append: site.baseurl | append: '/images/' | append: page.hero_image | jsonify }}
+    {% if page.schema_type == 'Review' %},"itemReviewed": { "@type": "VideoGame", "name": {{ page.game_name | default: page.title | jsonify }} }{% endif %}
     {% if page.score %},"reviewRating": { "@type": "Rating", "ratingValue": "{{ page.score }}", "bestRating": "10" }{% endif %}
   }
   </script>
