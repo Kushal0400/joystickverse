@@ -1,8 +1,9 @@
 ---
 layout: post
 title: "Resident Evil 4 Remake — Capcom's Greatest Achievement?"
+seo_title: "Resident Evil 4 Remake Review: Capcom's Best Remake?"
 date: 2026-08-10
-description: "Resident Evil 4 Remake review — Capcom's stunning reimagining of the 2005 classic, Leon Kennedy returns, new stealth systems, parry mechanics, and why this is one of the best action-horror games ever made."
+description: "Resident Evil 4 Remake review: Capcom's reimagining of the 2005 classic, the new parry and stealth systems, and why it still holds up."
 keywords: "Resident Evil 4 Remake review, Capcom, Leon Kennedy, RE4 Remake, RE Engine, action horror 2023"
 category: Horror
 type: Review
@@ -15,6 +16,7 @@ read_time: "9 min"
 excerpt: "Capcom's reimagining of the 2005 classic is nothing short of extraordinary — a perfect balance of horror, action, and pure fun."
 author_bio: "Gaming writer at JoystickVerse. Has completed RE4 Remake six times. Still buying from the Merchant."
 schema_type: Review
+game_name: "Resident Evil 4 Remake"
 
 specs:
   Developer: "Capcom"

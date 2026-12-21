@@ -1,8 +1,10 @@
 ---
 layout: post
 title: "God of War Laufey — First Look: Everything We Know About Faye's Standalone Adventure"
+seo_title: "God of War Laufey: Release Date, Story & First Look"
 date: 2026-07-08
-description: "God of War Laufey first look — Faye's standalone PS5 adventure, The Everywhen, new combat system, new characters, and release window."
+updated: 2026-12-21
+description: "God of War Laufey release date (May 20, 2027), Faye's story, The Everywhen setting, new combat system and everything confirmed for PS5."
 keywords: "God of War Laufey, Faye God of War, Santa Monica Studio, The Everywhen, PS5 exclusive 2027"
 category: Action
 type: News

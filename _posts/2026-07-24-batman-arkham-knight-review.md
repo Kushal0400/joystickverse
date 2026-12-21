@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Batman: Arkham Knight — Full Gotham Walkthrough"
+seo_title: "Batman: Arkham Knight Walkthrough & Review (2026)"
 date: 2026-07-24
 description: "Batman: Arkham Knight review — revisiting how Rocksteady's trilogy ended, the Batmobile, Scarecrow's fear plot, and why now is the perfect time to look back."
 keywords: "Batman Arkham Knight review, Rocksteady, Batmobile, Scarecrow, LEGO Batman Legacy of the Dark Knight"
@@ -15,6 +16,7 @@ read_time: "8 min"
 excerpt: "With LEGO Batman paying tribute to this era, we revisit how Rocksteady's trilogy actually came to a close."
 author_bio: "Gaming writer at JoystickVerse. Covers Action, Horror, and Mythology games. Still not over Kevin Conroy's final Arkham performance."
 schema_type: Review
+game_name: "Batman: Arkham Knight"
 
 specs:
   Developer: "Rocksteady Studios"

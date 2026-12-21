@@ -1,8 +1,10 @@
 ---
 layout: post
 title: "GTA 6 — Everything We Know: Release Date, Characters, Map & Gameplay"
+seo_title: "GTA 6: Release Date, Characters, Map & Gameplay"
 date: 2026-07-16
-description: "GTA 6 complete guide — release date November 19 2026, Lucia and Jason characters, Leonida map, gameplay systems and everything officially confirmed."
+updated: 2026-12-21
+description: "GTA 6 is out now on PS5 and Xbox Series X/S. Lucia and Jason, the Leonida map, gameplay systems and everything confirmed since launch."
 keywords: "GTA 6 release date, GTA 6 characters Lucia Jason, Leonida Vice City, GTA 6 gameplay, Rockstar Games"
 category: Action
 type: Guide

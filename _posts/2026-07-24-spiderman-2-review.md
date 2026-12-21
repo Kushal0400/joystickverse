@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Marvel's Spider-Man 2 — Best Superhero Game Ever Made?"
+seo_title: "Marvel's Spider-Man 2 Review: Worth It in 2026?"
 date: 2026-07-24
 description: "Marvel's Spider-Man 2 review — two playable heroes, Web Wings traversal, Venom and Kraven storyline, and how the PC port holds up in 2026."
 keywords: "Spider-Man 2 review, Insomniac Games, Peter Parker Miles Morales, Web Wings, Venom Kraven, Marvel Wolverine"
@@ -15,6 +16,7 @@ read_time: "8 min"
 excerpt: "With Marvel's Wolverine arriving September 2026 in the same universe, we revisit why Spider-Man 2 remains one of the finest superhero games ever made."
 author_bio: "Gaming writer at JoystickVerse. Still can't stop using Web Wings even when it's faster to swing."
 schema_type: Review
+game_name: "Marvel's Spider-Man 2"
 
 specs:
   Developer: "Insomniac Games"
