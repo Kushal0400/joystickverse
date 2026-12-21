@@ -1,0 +1,58 @@
+---
+layout: null
+title: "Kushal Sharma — Founder & Editor, JoystickVerse"
+---
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kushal Sharma — Founder &amp; Editor, JoystickVerse</title>
+  <meta name="description" content="Kushal Sharma writes and edits JoystickVerse, an independent gaming blog covering action and horror game reviews, guides and walkthroughs.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://joystickverse.com/author/kushal-sharma/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Kushal Sharma",
+      "url": "https://joystickverse.com/author/kushal-sharma/",
+      "jobTitle": "Founder & Editor",
+      "worksFor": { "@type": "Organization", "name": "JoystickVerse", "url": "https://joystickverse.com/" },
+      "knowsAbout": ["Action games", "Horror games", "Game reviews", "Game guides", "PlayStation", "PC gaming"],
+      "description": "Writes and edits JoystickVerse, an independent gaming blog covering action and horror games."
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800;900&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    .author-page{max-width:760px;margin:0 auto;padding:64px 20px 80px}
+    .author-page h1{font-family:Poppins,sans-serif;font-size:clamp(26px,5vw,40px);margin:0 0 6px}
+    .author-page .role{opacity:.7;margin:0 0 28px;font-size:15px}
+    .author-page p{line-height:1.75;opacity:.9}
+    .author-page h2{font-family:Poppins,sans-serif;font-size:20px;margin:36px 0 12px}
+    .author-page ul{list-style:none;padding:0;margin:0}
+    .author-page li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+    .author-page li a{text-decoration:none}
+    .author-page li a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <main class="author-page">
+    <h1>Kushal Sharma</h1>
+    <p class="role">Founder &amp; Editor, JoystickVerse</p>
+    <p>I write and edit JoystickVerse, an independent gaming blog covering action and horror games. Every review here comes from actually finishing the game, and every guide is written from what happened in my own playthroughs rather than from a press kit.</p>
+    <p>Coverage focuses on action-adventure and survival horror: God of War, Sekiro, Resident Evil, Silent Hill, Devil May Cry, Spider-Man and GTA. If a game has a combat system worth learning, it belongs here.</p>
+    <h2>Articles by Kushal Sharma</h2>
+    <ul>
+      {% for post in site.posts %}
+      <li><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </main>
+</body>
+</html>
