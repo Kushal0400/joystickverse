@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Sekiro Beginner's Guide: Combat & Tips"
+title: "Sekiro Beginner's Guide: Combat Tips (PC Keyboard & Mouse)"
 date: 2026-07-24
-description: "Sekiro beginner's guide: how posture, deflecting and prosthetic tools work, 10 beginner tips, common mistakes, and answers to what new players ask."
+description: "Sekiro combat tips for beginners: deflect, posture and perilous attacks, plus keyboard and mouse bindings and practice drills for PC players."
 keywords: "Sekiro beginners guide, Sekiro tips for beginners, Sekiro combat guide, Sekiro mechanics, Sekiro posture system, Sekiro tutorial, Sekiro Shadows Die Twice"
 category: Action
 type: Guide
 label: "🔥 Popular"
 hero_image: "sekiro-hero.jpg"
 read_time: "10 min"
-excerpt: "Master the posture system, use your prosthetic tools right, and avoid the mistakes that get new players killed. Combat, mechanics, tips and FAQ in one place."
-author_bio: "Gaming writer at JoystickVerse. Beat Sekiro on first playthrough (took 47 hours). Every hour was worth it."
+excerpt: "Sekiro combat tips for PC and console beginners: master the posture system, use your prosthetic tools right, and avoid the mistakes that get new players killed. Combat, mechanics, tips and FAQ in one place."
+author_bio: "Gaming writer at JoystickVerse. Plays Sekiro on PC with keyboard and mouse, and writes from what actually happened in the fights."
 schema_type: Article
 
 specs:
@@ -26,6 +26,8 @@ toc:
     label: "Why Sekiro Plays Differently"
   - id: "combat"
     label: "Sekiro Combat Guide: Attack, Deflect, Dodge"
+  - id: "pc-tips"
+    label: "Sekiro Combat Tips on Keyboard and Mouse"
   - id: "posture"
     label: "Master the Posture System"
   - id: "perilous"
@@ -69,6 +71,27 @@ Combat in Sekiro comes down to three actions, and beginners tend to lean on the 
 - **Dodge** when you can't deflect, especially against attacks the game marks as unblockable.
 
 The rhythm you're aiming for is simple: attack, deflect their answer, attack again. Holding block down works too, but it drains your own posture much faster than a well-timed tap, so treat it as a fallback, not a strategy.
+
+## Sekiro Combat Tips on Keyboard and Mouse {#pc-tips}
+
+I play Sekiro on PC with a keyboard and mouse. These are my bindings. They can be changed, so check your own Controls menu first.
+
+| Action | My binding |
+|---|---|
+| Attack | Left Click |
+| Deflect / Guard | Right Click |
+| Lock-on | Mouse Button 4 |
+| Grappling hook | Mouse Button 5 |
+| Jump | Space |
+| Dodge | Shift |
+
+My biggest problem was never knowing the counter. It was doing it in time. The red kanji would flash, I'd freeze for half a second, and the attack would land anyway. This is what I'd tell a new player:
+
+1. **Read the animation, not just the kanji.** The kanji says danger is coming. The animation tells you whether to use Mikiri Counter, jump or get out of reach.
+2. **Name the attack.** Say "thrust", "sweep" or "grab" before you press anything. It forces you to recognise it first.
+3. **Don't mash right click.** Spamming guard without reading the attack is how I lost most of my early attempts. If you can't read a combo, back off.
+4. **Hit once or twice, then defend.** Whenever I got greedy and swung a third or fourth time, the boss punished me.
+5. **Keep your fingers resting on Shift, Space and the mouse buttons** so you don't lose time hunting for keys.
 
 ## Master the Posture System {#posture}
 
