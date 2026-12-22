@@ -4,10 +4,15 @@ layout: null
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
+  {% include analytics.html %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://fonts.googleapis.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors 'none'">
+
   <meta name="description" content="About JoystickVerse — an independent gaming blog for honest reviews, guides, and news across Action, Horror, and Mythology games.">
   <title>About Us | JoystickVerse</title>
+  <link rel="canonical" href="https://joystickverse.com/about/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -125,6 +130,10 @@ button{font-family:inherit;cursor:pointer}
   .footer-grid{grid-template-columns:1fr}
 }
 </style>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "CollectionPage", "name": "About", "description": "Who writes JoystickVerse and how the reviews are made.", "url": "https://joystickverse.com/about/",
+    "isPartOf": { "@type": "WebSite", "name": "JoystickVerse", "url": "https://joystickverse.com/" } }
+  </script>
 </head>
 <body>
 
@@ -141,7 +150,7 @@ button{font-family:inherit;cursor:pointer}
       <div class="nav-dropdown">
         <button class="nav-item dropdown-trigger">Categories <i class="fas fa-chevron-down"></i></button>
         <div class="dropdown-panel">
-          <a href="index.html#posts" class="dp-item"><span class="dp-icon"><i class="fas fa-fist-raised"></i></span><span class="dp-text"><strong>Action</strong><small>7 Articles</small></span></a>
+          <a href="/#posts" class="dp-item"><span class="dp-icon"><i class="fas fa-fist-raised"></i></span><span class="dp-text"><strong>Action</strong><small>7 Articles</small></span></a>
           <a href="#" class="dp-item dp-soon"><span class="dp-icon"><i class="fas fa-ghost"></i></span><span class="dp-text"><strong>Horror</strong><small>Coming Soon</small></span><span class="soon-pill">Soon</span></a>
           <a href="#" class="dp-item dp-soon"><span class="dp-icon"><i class="fas fa-khanda"></i></span><span class="dp-text"><strong>Mythology</strong><small>Coming Soon</small></span><span class="soon-pill">Soon</span></a>
         </div>
@@ -151,7 +160,7 @@ button{font-family:inherit;cursor:pointer}
     </nav>
     <div class="nav-controls">
       <button id="themeBtn" class="ctrl-btn"><i class="fas fa-moon"></i></button>
-      <a href="index.html#newsletter" class="btn-subscribe"><i class="fas fa-bell"></i> Subscribe</a>
+      <a href="/#newsletter" class="btn-subscribe"><i class="fas fa-bell"></i> Subscribe</a>
       <button id="mobileToggle" class="mobile-toggle"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -172,12 +181,14 @@ button{font-family:inherit;cursor:pointer}
   <div class="about-grid">
     <div class="about-text">
       <h2>Why <span class="g">JoystickVerse</span> Exists</h2>
-      <p>Most gaming sites today are chasing clicks with recycled press releases. JoystickVerse started as something different — a single gamer's honest take on the titles worth your time, written without corporate polish getting in the way.</p>
-      <p>We're starting small and building something real. Right now the focus is Action games — deep dives, first looks, and guides that actually help. Horror and Mythology are next on the roadmap.</p>
+      <p>Most gaming sites today are chasing clicks with recycled press releases and AI-generated filler. JoystickVerse started as something different — a single gamer's honest take on the titles that actually matter, written without corporate polish getting in the way. No press kit summaries. No "10 Things You Didn't Know" listicles. Just real takes from someone who has sat in front of the games for dozens of hours.</p>
+      <p>Right now the focus is Action games — deep-dive reviews, first looks at new titles, and guides that actually help you beat the game instead of just skimming the story. Horror is live with full reviews of the major remakes, and Mythology is next on the roadmap with a dedicated section coming soon.</p>
+      <p>Every article you'll find on this site is written, researched and edited by me. I play the games, I write about them, and I stand behind every verdict. If I give a 7/10, that's because I spent 20 hours with it and found real gaps — not because of a scoring rubric I pulled from a spreadsheet.</p>
       <div class="value-list">
-        <div class="value-item"><i class="fas fa-check-circle"></i> Honest reviews, zero paid promotions</div>
-        <div class="value-item"><i class="fas fa-check-circle"></i> In-depth guides that actually help you play better</div>
-        <div class="value-item"><i class="fas fa-check-circle"></i> Written from a real gamer's perspective, not a template</div>
+        <div class="value-item"><i class="fas fa-check-circle"></i> Honest reviews, zero paid promotions or sponsored placements</div>
+        <div class="value-item"><i class="fas fa-check-circle"></i> In-depth guides written after actually completing the game, not skimming the first two hours</div>
+        <div class="value-item"><i class="fas fa-check-circle"></i> A real gamer's perspective — I play on PC and PlayStation, I test on both where relevant</div>
+        <div class="value-item"><i class="fas fa-check-circle"></i> New Delhi-based, covering both the global and regional gaming landscape</div>
       </div>
     </div>
     <div class="stat-card">
@@ -195,12 +206,12 @@ button{font-family:inherit;cursor:pointer}
     <div class="mv-card">
       <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
       <h3>Our Mission</h3>
-      <p>To give gamers honest, well-researched coverage they can actually trust — reviews and guides written by someone who's actually played the games, not skimmed a press kit.</p>
+      <p>To give gamers honest, well-researched coverage they can actually trust — reviews and guides written by someone who has genuinely played the games for tens of hours, not skimmed a press kit. Every article is backed by real playtime, and every score reflects a full playthrough experience.</p>
     </div>
     <div class="mv-card">
       <div class="mv-icon"><i class="fas fa-eye"></i></div>
       <h3>Our Vision</h3>
-      <p>To grow JoystickVerse into a go-to destination for Action, Horror, and Mythology gaming content — built one honest article at a time.</p>
+      <p>To grow JoystickVerse into a go-to destination for Action, Horror, and Mythology gaming content — built one honest article at a time. The long-term goal is to become the reference source Indian and global gamers come back to for coverage that isn't recycled from press releases or generated by AI. The Mythology category, a first for Indian gaming content, will be a major focus in the coming months.</p>
     </div>
   </div>
 
@@ -208,7 +219,7 @@ button{font-family:inherit;cursor:pointer}
   <div class="about-cta">
     <h2>Explore the <span class="g">Blog</span></h2>
     <p>Check out our latest Action game coverage — reviews, first looks, and guides.</p>
-    <a href="index.html#posts" class="btn-primary"><i class="fas fa-compass"></i> Explore Articles</a>
+    <a href="/#posts" class="btn-primary"><i class="fas fa-compass"></i> Explore Articles</a>
   </div>
 
 </main>
@@ -230,10 +241,10 @@ button{font-family:inherit;cursor:pointer}
       <div class="fc-col"><h4>Quick Links</h4><ul>
         <li><a href="{{ site.baseurl }}/"><i class="fas fa-chevron-right"></i> Home</a></li>
         <li><a href="{{ site.baseurl }}/blog/"><i class="fas fa-chevron-right"></i> Blog</a></li>
-        <li><a href="index.html#newsletter"><i class="fas fa-chevron-right"></i> Newsletter</a></li>
+        <li><a href="/#newsletter"><i class="fas fa-chevron-right"></i> Newsletter</a></li>
       </ul></div>
       <div class="fc-col"><h4>Categories</h4><ul>
-        <li><a href="index.html#posts"><i class="fas fa-chevron-right"></i> Action</a></li>
+        <li><a href="/#posts"><i class="fas fa-chevron-right"></i> Action</a></li>
         <li><a href="#" class="fc-muted"><i class="fas fa-chevron-right"></i> Horror <span class="soon-pill">Soon</span></a></li>
         <li><a href="#" class="fc-muted"><i class="fas fa-chevron-right"></i> Mythology <span class="soon-pill">Soon</span></a></li>
       </ul></div>

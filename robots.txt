@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
 
+# Block duplicate /index.html patterns from being indexed
+Disallow: /index.html
+Disallow: /about/index.html
+Disallow: /contact/index.html
+Disallow: /horror/index.html
+Disallow: /action/index.html
+Disallow: /blog/index.html
+
 Sitemap: https://joystickverse.com/sitemap.xml

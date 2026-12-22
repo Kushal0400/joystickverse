@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Devil May Cry 5 (DMC5) Review: Nero, Dante & V"
+seo_title: "Devil May Cry 5 Review: Nero, Dante & V Explained"
 date: 2026-07-26
 description: "Devil May Cry 5 (DMC5) review: how Nero, V and Dante play, the Devil Breaker system, SSS ranking, boss fights, and what the Vergil DLC adds."
 keywords: "Devil May Cry 5 review, DMC5 review, dmc 5, DMC5 Nero Dante V, Devil May Cry 5 genre, Devil Breaker, SSS rank, Capcom character action game"

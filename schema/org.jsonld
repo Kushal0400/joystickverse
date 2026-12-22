@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://joystickverse.com/#org",
+  "name": "JoystickVerse",
+  "url": "https://joystickverse.com/",
+  "description": "Independent gaming blog covering in-depth Action and Horror game reviews, guides, and walkthroughs.",
+  "logo": "https://joystickverse.com/images/logo.png",
+  "founder": { "@id": "https://joystickverse.com/author/kushal-sharma/#person" },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "New Delhi",
+    "addressCountry": "IN"
+  }
+}

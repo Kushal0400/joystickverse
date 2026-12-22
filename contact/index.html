@@ -4,10 +4,15 @@ layout: null
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
+  {% include analytics.html %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Get in touch with JoystickVerse — questions, collabs, or feedback on our gaming coverage.">
-  <title>Contact | JoystickVerse</title>
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://fonts.googleapis.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors 'none'">
+
+  <meta name="description" content="Get in touch with JoystickVerse for questions, corrections, collaborations or review requests. Independent gaming coverage from New Delhi, India.">
+  <title>Contact JoystickVerse | Questions, Collabs & Corrections</title>
+  <link rel="canonical" href="https://joystickverse.com/contact/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -117,6 +122,16 @@ button{font-family:inherit;cursor:pointer}
   .footer-grid{grid-template-columns:1fr}
 }
 </style>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "ContactPage", "name": "Contact", "description": "How to reach JoystickVerse — questions, corrections, review requests, and collaborations.", "url": "https://joystickverse.com/contact/",
+    "isPartOf": { "@type": "WebSite", "name": "JoystickVerse", "url": "https://joystickverse.com/" },
+    "publisher": { "@id": "https://joystickverse.com/#org" } }
+  </script>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "Organization", "@id": "https://joystickverse.com/#org",
+    "name": "JoystickVerse", "url": "https://joystickverse.com/",
+    "founder": { "@id": "https://joystickverse.com/author/kushal-sharma/#person" } }
+  </script>
 </head>
 <body>
 
@@ -133,7 +148,7 @@ button{font-family:inherit;cursor:pointer}
       <div class="nav-dropdown">
         <button class="nav-item dropdown-trigger">Categories <i class="fas fa-chevron-down"></i></button>
         <div class="dropdown-panel">
-          <a href="index.html#posts" class="dp-item"><span class="dp-icon"><i class="fas fa-fist-raised"></i></span><span class="dp-text"><strong>Action</strong><small>7 Articles</small></span></a>
+          <a href="/#posts" class="dp-item"><span class="dp-icon"><i class="fas fa-fist-raised"></i></span><span class="dp-text"><strong>Action</strong><small>7 Articles</small></span></a>
           <a href="#" class="dp-item dp-soon"><span class="dp-icon"><i class="fas fa-ghost"></i></span><span class="dp-text"><strong>Horror</strong><small>Coming Soon</small></span><span class="soon-pill">Soon</span></a>
           <a href="#" class="dp-item dp-soon"><span class="dp-icon"><i class="fas fa-khanda"></i></span><span class="dp-text"><strong>Mythology</strong><small>Coming Soon</small></span><span class="soon-pill">Soon</span></a>
         </div>
@@ -143,7 +158,7 @@ button{font-family:inherit;cursor:pointer}
     </nav>
     <div class="nav-controls">
       <button id="themeBtn" class="ctrl-btn"><i class="fas fa-moon"></i></button>
-      <a href="index.html#newsletter" class="btn-subscribe"><i class="fas fa-bell"></i> Subscribe</a>
+      <a href="/#newsletter" class="btn-subscribe"><i class="fas fa-bell"></i> Subscribe</a>
       <button id="mobileToggle" class="mobile-toggle"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -155,7 +170,7 @@ button{font-family:inherit;cursor:pointer}
   <div class="breadcrumb"><a href="{{ site.baseurl }}/">Home</a> <i class="fas fa-chevron-right"></i> <span>Contact</span></div>
   <span class="section-eyebrow"><i class="fas fa-paper-plane"></i> Get In Touch</span>
   <h1>Let's <span class="g">Connect</span></h1>
-  <p>Questions, feedback, or just want to talk about games? Reach out — I read every message.</p>
+  <p>Questions, corrections, review requests, or just want to talk games? I read and respond to every message personally — no auto-replies, no support tickets. JoystickVerse is a solo project, so when you email me, you're talking directly to the person who writes the articles you're reading.</p>
 </div>
 
 <main class="container contact-wrap">
@@ -213,7 +228,15 @@ button{font-family:inherit;cursor:pointer}
       </div>
       <div class="faq-item">
         <div class="faq-q"><i class="fas fa-caret-right"></i> Do you do sponsored content?</div>
-        <div class="faq-a">No. JoystickVerse reviews are unpaid and unsponsored — that's a core value here, not a marketing line.</div>
+        <div class="faq-a">No. JoystickVerse reviews are unpaid and unsponsored — that's a core value here, not a marketing line. If a publisher ever offers to pay for favourable coverage, I decline. The site runs on ad-free, reader-first principles for now.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><i class="fas fa-caret-right"></i> What platforms do you cover?</div>
+        <div class="faq-a">PC (Steam) and PlayStation (PS5) are the primary platforms. If a title is PS4-only or has a notable PC port, I'll note it in the review. Xbox coverage is limited — I don't own the hardware, so I won't pretend to know the Xbox-specific experience.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><i class="fas fa-caret-right"></i> How do you get games for review?</div>
+        <div class="faq-a">I buy at retail when a title is out. Occasionally a publisher sends a review code, and I disclose that at the top of the article. I don't accept embargoed press builds — I review the same version you play, at launch or later.</div>
       </div>
     </div>
 
@@ -237,10 +260,10 @@ button{font-family:inherit;cursor:pointer}
       <div class="fc-col"><h4>Quick Links</h4><ul>
         <li><a href="{{ site.baseurl }}/"><i class="fas fa-chevron-right"></i> Home</a></li>
         <li><a href="{{ site.baseurl }}/blog/"><i class="fas fa-chevron-right"></i> Blog</a></li>
-        <li><a href="index.html#newsletter"><i class="fas fa-chevron-right"></i> Newsletter</a></li>
+        <li><a href="/#newsletter"><i class="fas fa-chevron-right"></i> Newsletter</a></li>
       </ul></div>
       <div class="fc-col"><h4>Categories</h4><ul>
-        <li><a href="index.html#posts"><i class="fas fa-chevron-right"></i> Action</a></li>
+        <li><a href="/#posts"><i class="fas fa-chevron-right"></i> Action</a></li>
         <li><a href="#" class="fc-muted"><i class="fas fa-chevron-right"></i> Horror <span class="soon-pill">Soon</span></a></li>
         <li><a href="#" class="fc-muted"><i class="fas fa-chevron-right"></i> Mythology <span class="soon-pill">Soon</span></a></li>
       </ul></div>

@@ -1,8 +1,9 @@
 ---
 layout: post
 title: "Silent Hill 2 Remake — The Best Horror Game of 2024?"
+seo_title: "Silent Hill 2 Remake Review: Is It Worth Playing?"
 date: 2026-08-10
-description: "Silent Hill 2 Remake review — Bloober Team's faithful reimagining of Konami's classic, new over-the-shoulder camera, psychological horror, and why James Sunderland's story still hits harder than anything else in the genre."
+description: "Silent Hill 2 Remake review: Bloober Team's take on Konami's classic, the new over-the-shoulder camera, and whether it does the original justice."
 keywords: "Silent Hill 2 Remake review, Bloober Team, Konami, James Sunderland, Pyramid Head, psychological horror 2024"
 category: Horror
 type: Review
@@ -15,6 +16,7 @@ read_time: "9 min"
 excerpt: "Bloober Team's remake of one of gaming's most beloved horror titles — faithful, gorgeous, and genuinely terrifying. Here's our full review."
 author_bio: "Gaming writer at JoystickVerse. Played Silent Hill 2 Remake with headphones at midnight. Made a mistake."
 schema_type: Review
+game_name: "Silent Hill 2 Remake"
 
 specs:
   Developer: "Bloober Team"

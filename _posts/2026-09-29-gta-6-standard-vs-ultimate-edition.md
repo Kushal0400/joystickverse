@@ -1,8 +1,10 @@
 ---
 layout: post
 title: "GTA 6 Standard vs Ultimate Edition: Which to Buy?"
+seo_title: "GTA 6 Standard vs Ultimate Edition: Which to Buy?"
 date: 2026-09-29
-description: "GTA 6 Standard vs Ultimate Edition: prices, what each includes, pre-order bonuses, the upgrade option, and pre-load date, so you can pick before launch."
+updated: 2026-12-21
+description: "GTA 6 Standard vs Ultimate Edition: what each includes, the $79.99 vs $99.99 price gap, pre-order bonuses and whether the upgrade is worth it."
 keywords: "GTA 6 editions, GTA 6 Ultimate Edition, GTA 6 Standard Edition, GTA 6 pre-order, GTA 6 price, GTA 6 pre-load date"
 category: Action
 type: Guide
@@ -19,7 +21,7 @@ specs:
   "Release Date": "November 19, 2026"
   "Standard Edition": "$79.99"
   "Ultimate Edition": "$99.99"
-  "Digital Pre-Load": "November 12, 2026"
+  "Digital Pre-Load": "November 10, 2026"
 
 toc:
   - id: "editions"
@@ -38,9 +40,18 @@ toc:
     label: "JoystickVerse Take"
 
 verdict: "For most players, the Standard Edition is the right call. It's the complete game, and you can move up to Ultimate later for a flat upgrade fee if you find you want the extras. Ultimate makes sense if you already know you'll play for a long time and enjoy collecting vehicles, weapons and properties from day one. Whichever you pick, check Rockstar's official page before you pay, because bonuses and prices can change between now and launch."
+faq:
+  - q: "Does GTA 6 come to PC?"
+    a: "Rockstar has not announced a PC version or date. The game is confirmed for PS5 and Xbox Series X|S."
+  - q: "Is GTA Online included?"
+    a: "Rockstar has not announced a GTA 6 online mode. Current store listings describe the game as single-player, and the GTA+ month with digital pre-orders applies to the existing GTA Online."
+  - q: "How big is the download?"
+    a: "Reports put the pre-load at roughly 212 GB on PS5 and Xbox Series X|S. Check your console's free space before you start."
+  - q: "Can I get a physical disc?"
+    a: "The boxed version comes with a download code, so the game still has to be downloaded."
 ---
 
-With GTA 6 arriving on **November 19, 2026**, the biggest buying question left is simple: Standard or Ultimate? This guide breaks down what each edition costs and includes, so you can decide before you pre-order. For everything else about the game, our main [GTA 6 guide](/gta-6-everything-we-know/) covers the story, characters and map.
+GTA 6 has been out since **November 19, 2026**, and the buying question is still the same one: Standard or Ultimate? This guide breaks down what each edition costs and includes, so you can decide whether the $20 upgrade is worth it for how you actually play. For everything else about the game, our main [GTA 6 guide](/gta-6-everything-we-know/) covers the story, characters and map.
 
 {% include specs.html %}
 
@@ -66,7 +77,7 @@ These are extras, not a different game. If you mainly care about the story of Ja
 
 Pre-orders opened on June 25, 2026, and include the **Vintage Vice City Pack**. It contains a 1955 Vapid Stanier Sedan with a garage, extra styles and an exclusive weapon pattern. Digital pre-orders also come with one free month of GTA+, which renews as a paid subscription unless you cancel it.
 
-Digital pre-loading starts at local midnight on **November 12**, a week before launch. According to Rockstar's support page, the boxed version is also released on that date and contains a download code, not a game disc. That means a physical copy won't save you the download either way.
+Digital pre-loading started at local midnight on **November 10, 2026**, a week before launch. According to Rockstar's support page, the boxed version is also released on that date and contains a download code, not a game disc. That means a physical copy won't save you the download either way.
 
 ## Which Edition Should You Buy? {#which}
 
@@ -80,11 +91,11 @@ The one option we'd avoid is paying for Ultimate just because it feels like the 
 
 ## Quick Answers {#faq}
 
-**Does GTA 6 come to PC?** Rockstar hasn't announced a PC version or date. For now it's confirmed for PS5 and Xbox Series X|S only.
+**Does GTA 6 come to PC?** Not yet. Rockstar has not announced a PC version or date. GamesBeat reported a Q1 2027 target from unnamed sources, which remains unconfirmed.
 
 **Is GTA Online included?** Rockstar hasn't announced a GTA 6 online mode. Current store listings describe the game as single-player, and the GTA+ month with digital pre-orders applies to the existing GTA Online.
 
-**How big is the download?** Rockstar hasn't shared a file size yet. Treat any number you see online as an estimate until pre-loading begins.
+**How big is the download?** Roughly 212 GB. That is the pre-load size reported at launch, before patches.
 
 **Can I get a physical disc?** The boxed version comes with a download code, so the game still has to be downloaded.
 

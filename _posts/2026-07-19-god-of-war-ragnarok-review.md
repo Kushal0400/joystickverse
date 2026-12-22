@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "God of War Ragnarök — The Best Action Game of the Decade?"
+seo_title: "God of War Ragnarök Review: Still the Benchmark?"
 date: 2026-07-19
 description: "God of War Ragnarök review — why it's still the benchmark for action-adventure games, with Valhalla DLC and PC port now complete."
 keywords: "God of War Ragnarok review, Santa Monica Studio, Valhalla DLC, Norse saga, PS5 PC port"
@@ -15,6 +16,7 @@ read_time: "8 min"
 excerpt: "Years later, with the free Valhalla DLC and PC port complete, we revisit why Ragnarök still holds up as one of the finest action games ever made."
 author_bio: "Gaming writer at JoystickVerse. Has put well over 60 hours into this game and still finds new things."
 schema_type: Review
+game_name: "God of War Ragnarök"
 
 specs:
   Developer: "Santa Monica Studio"

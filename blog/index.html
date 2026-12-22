@@ -5,11 +5,16 @@ title: "All Articles — JoystickVerse"
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
+  {% include analytics.html %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="All gaming articles, reviews and guides on JoystickVerse.">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://fonts.googleapis.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors 'none'">
+
+  <meta name="description" content="Every gaming review, guide and walkthrough on JoystickVerse: GTA 6, God of War, Sekiro, Resident Evil and more. Written by players, for players.">
   <meta name="robots" content="index, follow">
-  <title>All Articles — JoystickVerse</title>
+  <title>All Gaming Articles, Reviews & Guides | JoystickVerse</title>
+  <link rel="canonical" href="https://joystickverse.com/blog/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -57,8 +62,13 @@ title: "All Articles — JoystickVerse"
     }
     .btn-load-more:hover { opacity: 0.85; transform: translateY(-2px); }
   </style>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "CollectionPage", "name": "All Articles", "description": "Every review, guide and walkthrough published on JoystickVerse.", "url": "https://joystickverse.com/blog/",
+    "isPartOf": { "@type": "WebSite", "name": "JoystickVerse", "url": "https://joystickverse.com/" } }
+  </script>
 </head>
 <body>
+  <h1 class="sr-only">All Articles on JoystickVerse</h1>
 
   <div id="progressBar" class="progress-bar"></div>
 
@@ -76,7 +86,7 @@ title: "All Articles — JoystickVerse"
         {% for post in site.posts %}
         <article class="post-card reveal {% if forloop.index > 6 %}hidden-card{% endif %}" data-delay="{{ forloop.index0 }}">
           <div class="card-img">
-            <img src="{{ site.baseurl }}/images/{{ post.hero_image }}" alt="{{ post.title }}" loading="lazy">
+            <img src="{{ site.baseurl }}/images/{{ post.hero_image }}" alt="{{ post.title }}" loading="lazy" width="1200" height="675">
             <div class="card-img-overlay"></div>
             <span class="cat-tag">{{ post.category | default: "Action" }}</span>
             {% if post.label %}<span class="card-label label-new">{{ post.label }}</span>{% endif %}

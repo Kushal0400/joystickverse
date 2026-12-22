@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://joystickverse.com/author/kushal-sharma/#person",
+  "name": "Kushal Sharma",
+  "url": "https://joystickverse.com/author/kushal-sharma/",
+  "jobTitle": "Founder & Editor",
+  "description": "Kushal Sharma writes and edits JoystickVerse, an independent gaming blog covering action and horror games.",
+  "worksFor": { "@id": "https://joystickverse.com/#org" },
+  "knowsAbout": [
+    "Action games",
+    "Horror games",
+    "Game reviews",
+    "Game guides",
+    "PC gaming",
+    "PlayStation"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "New Delhi",
+    "addressCountry": "IN"
+  }
+}

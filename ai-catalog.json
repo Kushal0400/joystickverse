@@ -1,0 +1,28 @@
+{
+  "name": "JoystickVerse",
+  "url": "https://joystickverse.com/",
+  "description": "Independent gaming blog covering in-depth reviews, guides and walkthroughs for Action and Horror games. No sponsored content.",
+  "type": "blog",
+  "audience": "PC and console gamers, action game enthusiasts, horror game fans",
+  "content_type": ["reviews", "guides", "walkthroughs", "comparisons", "news"],
+  "language": "en",
+  "updated": "2026-12-22",
+  "author": {
+    "name": "Kushal Sharma",
+    "url": "https://joystickverse.com/author/kushal-sharma/",
+    "job_title": "Founder & Editor",
+    "location": "New Delhi, India"
+  },
+  "sections": [
+    { "title": "Action Games", "url": "https://joystickverse.com/action/", "description": "Reviews and guides for God of War, GTA 6, Sekiro, DMC5, Spider-Man 2, Batman Arkham Knight." },
+    { "title": "Horror Games", "url": "https://joystickverse.com/horror/", "description": "Reviews for Resident Evil 4 Remake, Silent Hill 2 Remake and upcoming horror titles." },
+    { "title": "All Articles", "url": "https://joystickverse.com/blog/", "description": "Complete archive of all published articles on JoystickVerse." },
+    { "title": "About", "url": "https://joystickverse.com/about/", "description": "Who writes JoystickVerse, testing methodology, and editorial values." }
+  ],
+  "crawling": {
+    "robots_txt": "https://joystickverse.com/robots.txt",
+    "llms_txt": "https://joystickverse.com/llms.txt",
+    "preferred_format": "html",
+    "max_content_length": 5000
+  }
+}

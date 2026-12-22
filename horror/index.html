@@ -5,17 +5,39 @@ title: "Horror Games — JoystickVerse"
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
+  {% include analytics.html %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Best horror game reviews and guides on JoystickVerse. Survive the darkness with in-depth breakdowns.">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://fonts.googleapis.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors 'none'">
+
+  <meta name="description" content="Horror game reviews and guides on JoystickVerse: Silent Hill 2 Remake, Resident Evil 4 Remake and more. Honest takes, spoiler-aware, no hype.">
   <meta name="robots" content="index, follow">
-  <title>Horror Games — JoystickVerse</title>
+  <title>Horror Game Reviews & Guides | JoystickVerse</title>
+  <link rel="canonical" href="https://joystickverse.com/horror/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/style.css">
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "CollectionPage", "name": "Horror Games", "description": "In-depth horror game reviews and guides. Resident Evil 4 Remake, Silent Hill 2 Remake and more — spoiler-aware, no-hype analysis of the survival-horror canon.", "url": "https://joystickverse.com/horror/",
+    "isPartOf": { "@type": "WebSite", "name": "JoystickVerse", "url": "https://joystickverse.com/" },
+    "publisher": { "@id": "https://joystickverse.com/#org" } }
+  </script>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "Person", "@id": "https://joystickverse.com/author/kushal-sharma/#person",
+    "name": "Kushal Sharma", "url": "https://joystickverse.com/author/kushal-sharma/",
+    "jobTitle": "Founder & Editor", "worksFor": { "@id": "https://joystickverse.com/#org" } }
+  </script>
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "Organization", "@id": "https://joystickverse.com/#org",
+    "name": "JoystickVerse", "url": "https://joystickverse.com/",
+    "description": "Independent gaming blog covering in-depth Action and Horror game reviews, guides, and walkthroughs.",
+    "founder": { "@id": "https://joystickverse.com/author/kushal-sharma/#person" } }
+  </script>
 </head>
 <body>
+  <h1 class="sr-only">Horror Game Reviews and Guides</h1>
 
   <div id="progressBar" class="progress-bar"></div>
 
@@ -28,6 +50,12 @@ title: "Horror Games — JoystickVerse"
         <h2>Face Your <span class="g">Fears</span></h2>
         {% assign horror_posts = site.posts | where: "category", "Horror" %}
         <p>{{ horror_posts | size }} horror articles published and counting.</p>
+        <div style="max-width:680px;margin:20px auto 0;text-align:left;color:var(--muted);font-size:.94rem;line-height:1.8">
+          <p style="margin-bottom:14px">The horror gaming scene has exploded over the last five years, and with it a wave of remakes and spiritual successors that genuinely outclass their predecessors. This section of JoystickVerse is dedicated to covering those titles — not with the breathless hype of mainstream outlets, but with the kind of measured, spoiler-aware analysis that helps you decide whether a game is worth your time before you start the jump-scare gauntlet.</p>
+          <p style="margin-bottom:14px">We currently cover the major survival-horror remakes (Resident Evil 4, Silent Hill 2) with full reviews that go beyond the first hour. Each review covers gameplay mechanics, AI behaviour in the monsters, the difference between the remake and the original, and where the game actually earns its tension versus where it relies on cheap scares. Guides and walkthroughs follow alongside, so you're not stuck on a single boss fight at 2 AM.</p>
+          <p style="margin-bottom:14px">Mythology-flavoured horror is also on the roadmap — a space where the Indian market is significantly under-served — but that's a project for the next phase. For now, the Western survival-horror canon is where our depth is strongest.</p>
+          <p style="margin-bottom:0"><strong style="color:var(--pri-lite)">How I score horror games:</strong> I weight atmospheric tension and AI behaviour over raw jump-scare frequency. A game that builds dread over 30 minutes earns more points than one that relies on a single well-choreographed scare every five minutes. The 10-point scale covers: atmosphere and audio design (2), combat or stealth mechanics (3), narrative and character depth (2), technical performance (2), and replay value (1).</p>
+        </div>
       </div>
 
       <div class="posts-grid">
@@ -35,7 +63,7 @@ title: "Horror Games — JoystickVerse"
         {% for post in horror_posts %}
         <article class="post-card reveal" data-delay="{{ forloop.index0 }}">
           <div class="card-img">
-            <img src="{{ site.baseurl }}/images/{{ post.hero_image }}" alt="{{ post.title }}" loading="lazy">
+            <img src="{{ site.baseurl }}/images/{{ post.hero_image }}" alt="{{ post.title }}" loading="lazy" width="1200" height="675">
             <div class="card-img-overlay"></div>
             <span class="cat-tag">{{ post.category }}</span>
             {% if post.label %}<span class="card-label label-new">{{ post.label }}</span>{% endif %}
